@@ -7,7 +7,7 @@ export default defineAppConfig({
       neutral: 'zinc'
     },
     badge: {
-      defaultVariants: {
+      defaultVariants: { 
         variant: 'outline',
         size: 'md'
       }
